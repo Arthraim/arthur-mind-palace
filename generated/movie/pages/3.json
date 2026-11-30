@@ -2,9 +2,39 @@
   "kind": "movie",
   "page": 3,
   "pageSize": 30,
-  "totalEntries": 1409,
-  "totalPages": 47,
+  "totalEntries": 1411,
+  "totalPages": 48,
   "entries": [
+    {
+      "kind": "movie",
+      "sourceId": "1864810",
+      "title": "红楼梦",
+      "originalTitle": "87版红楼梦 / 央视版红楼梦",
+      "year": "1987",
+      "coverPath": "covers/movie/1864810.webp",
+      "coverUrl": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2554030915.webp",
+      "detailUrl": "/movie/1864810",
+      "listSummary": "1987-05-02(中国大陆) / 欧阳奋强 / 陈晓旭 / 邓婕 / 张莉 / 李婷 / 袁玫 / 张蕾 / 郭霄珍 / 周贤珍 / 郑铮 / 中国大陆 / 王扶林 / 45分钟 / 剧情 / 爱情 / 古装 / 曹雪芹 Xueqin Cao / 周雷 Lei Zhou / 刘耕路 Geng-lu Liu / 周岭 Ling Zhou / 汉语普通话",
+      "rating": 5,
+      "markedAt": "2025-11-14 22:03:29",
+      "estimatedMarkedAtRange": null,
+      "comment": null
+    },
+    {
+      "kind": "movie",
+      "sourceId": "27615467",
+      "title": "大法官金斯伯格",
+      "originalTitle": "RBG / 女大法官金斯伯格 / 鲁斯·巴德·金斯伯格",
+      "year": "2018",
+      "coverPath": "covers/movie/27615467.webp",
+      "coverUrl": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2511664915.webp",
+      "detailUrl": "/movie/27615467",
+      "listSummary": "2018-01-21(圣丹斯电影节) / 鲁斯·巴德·金斯伯格 / 比尔·克林顿 / 奥林·G·哈奇 / 拉什·林博 / 安东宁·斯卡利亚 / 格洛丽亚·斯泰纳姆 / 妮娜·托滕贝格 / 乔治·W· 布什 / 巴拉克·奥巴马 / 唐纳德·特朗普 / 美国 / 朱莉·科昂 / 贝齐·韦斯特 / Julie Cohen / 98分钟 / 大法官金斯伯格 / 传记 / 纪录片 / 英语",
+      "rating": 5,
+      "markedAt": "2025-11-14 21:20:03",
+      "estimatedMarkedAtRange": null,
+      "comment": null
+    },
     {
       "kind": "movie",
       "sourceId": "2157131",
@@ -424,36 +454,6 @@
       "markedAt": "2025-05-25 19:39:59",
       "estimatedMarkedAtRange": null,
       "comment": "最唏嘘的还是一起进宫的三个人的命运起伏。总体感觉是个复仇爽剧。"
-    },
-    {
-      "kind": "movie",
-      "sourceId": "34780991",
-      "title": "哪吒之魔童闹海",
-      "originalTitle": "哪吒2 / 哪吒2之魔童闹海",
-      "year": "2025",
-      "coverPath": "covers/movie/34780991.webp",
-      "coverUrl": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2916323291.webp",
-      "detailUrl": "/movie/34780991",
-      "listSummary": "2025-01-29(中国大陆) / 吕艳婷 / 囧森瑟夫 / 瀚墨 / 陈浩 / 绿绮 / 张珈铭 / 杨卫 / 王德顺 / 雨辰 / 李南 / 中国大陆 / 饺子 / 144分钟 / 剧情 / 喜剧 / 动画 / 奇幻 / 饺子 Yu Yang / 汉语普通话",
-      "rating": 4,
-      "markedAt": "2025-05-12 12:19:32",
-      "estimatedMarkedAtRange": null,
-      "comment": "感觉也不至于吹上天"
-    },
-    {
-      "kind": "movie",
-      "sourceId": "35861791",
-      "title": "初步举证",
-      "originalTitle": "National Theatre Live: Prima Facie / 英国国家剧院现场：初步举证 / 初步证据",
-      "year": "2022",
-      "coverPath": "covers/movie/35861791.webp",
-      "coverUrl": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2918386473.webp",
-      "detailUrl": "/movie/35861791",
-      "listSummary": "2022-07-21(英国点映) / 2022-07-21(爱尔兰) / 2025-02-28(中国大陆) / 朱迪·科默 / 英国 / 贾斯汀·马丁 / 109分钟 / 初步举证 / 剧情 / Suzie Miller / 英语",
-      "rating": 5,
-      "markedAt": "2025-05-01 16:25:49",
-      "estimatedMarkedAtRange": null,
-      "comment": "台词高速地在内心、对话、客观描写等等内容里快速的穿插切换，非常考验观众的注意力和理解能力。哭的没停过，哭着哭着觉得剧情其实也没有什么煽情技巧，纯粹是理性的展现了事情本身和她内心的真实，甚至这个理性的真实还在试图理性地呼吁些什么。只是这个真实确实挺好哭的。"
     }
   ]
 }

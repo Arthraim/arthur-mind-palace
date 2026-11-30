@@ -2,9 +2,39 @@
   "kind": "movie",
   "page": 8,
   "pageSize": 30,
-  "totalEntries": 1409,
-  "totalPages": 47,
+  "totalEntries": 1411,
+  "totalPages": 48,
   "entries": [
+    {
+      "kind": "movie",
+      "sourceId": "35315950",
+      "title": "灌篮高手",
+      "originalTitle": "The First Slam Dunk / 灌篮高手电影版 / 灌篮高手：THE FIRST",
+      "year": "2022",
+      "coverPath": "covers/movie/35315950.webp",
+      "coverUrl": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2910235168.webp",
+      "detailUrl": "/movie/35315950",
+      "listSummary": "2022-12-03(日本) / 2023-04-20(中国大陆) / 2024-08-03(中国大陆重映) / 仲村宗悟 / 笠间淳 / 木村昴 / 神尾晋一郎 / 三宅健太 / 岩崎谅太 / 坂本真绫 / 濑户麻沙美 / 宝龟克寿 / 小林亲弘 / 日本 / 井上雄彦 / 124分钟 / 灌篮高手 / 动画 / 运动 / 井上雄彦 Inoue Takehiko / 日语",
+      "rating": 5,
+      "markedAt": "2023-04-21 00:00:25",
+      "estimatedMarkedAtRange": null,
+      "comment": "比赛部分不如漫画，比赛之外超越漫画"
+    },
+    {
+      "kind": "movie",
+      "sourceId": "30376895",
+      "title": "安多 第一季",
+      "originalTitle": "Andor Season 1 / 星球大战外传：侠盗一号角色前传剧 / 安道尔(台)",
+      "year": "2022",
+      "coverPath": "covers/movie/30376895.webp",
+      "coverUrl": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2877106534.webp",
+      "detailUrl": "/movie/30376895",
+      "listSummary": "2022-09-21(美国) / 迭戈·卢纳 / 斯特兰·斯卡斯加德 / 吉娜薇·欧瑞丽 / 丹妮斯·高夫 / 凯尔·索列尔 / 阿德里娅·阿霍纳 / 费奥纳·肖 / 安迪·瑟金斯 / 福里斯特·惠特克 / 乔普林·西伯顿 / 美国 / 托比·海恩斯 / 苏珊娜·怀特 / 本·卡隆 / 安多 / 40-55分钟 / 安多 / 剧情 / 动作 / 科幻 / 惊悚 / 冒险 / 托尼·吉尔罗伊 Tony Gilroy / 丹·吉尔罗伊 Dan Gilroy / 史蒂芬·希夫 Stephen Schiff / 鲍尔·威利蒙 Beau Willimon / 乔治·卢卡斯 George Lucas / 英语",
+      "rating": 5,
+      "markedAt": "2023-04-14 10:16:21",
+      "estimatedMarkedAtRange": null,
+      "comment": "rogue one把电影开头轻描淡写的事情写了一个史诗的前奏，安多把整个乐章给完整起来，每一个为了反抗军付出努力和生命的人都显得尤其悲壮。"
+    },
     {
       "kind": "movie",
       "sourceId": "34941536",
@@ -424,36 +454,6 @@
       "markedAt": "2022-09-18 13:36:48",
       "estimatedMarkedAtRange": null,
       "comment": "高清粤语就是船新电影"
-    },
-    {
-      "kind": "movie",
-      "sourceId": "1297518",
-      "title": "九品芝麻官",
-      "originalTitle": "九品芝麻官之白面包青天 / Hail the Judge",
-      "year": "1994",
-      "coverPath": "covers/movie/1297518.webp",
-      "coverUrl": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p648370300.webp",
-      "detailUrl": "/movie/1297518",
-      "listSummary": "1994-03-31(中国香港) / 周星驰 / 吴孟达 / 张敏 / 徐锦江 / 钟丽缇 / 蔡少芬 / 吴启华 / 邹兆龙 / 梁荣忠 / 黄一飞 / 中国香港 / 王晶 / 108分钟 / 剧情 / 喜剧 / 古装 / [佚名] / 王晶 Jing Wong / 粤语",
-      "rating": 5,
-      "markedAt": "2022-09-18 00:59:31",
-      "estimatedMarkedAtRange": null,
-      "comment": "第一次看粤语，现在的版本非常高清啊，满足"
-    },
-    {
-      "kind": "movie",
-      "sourceId": "34477861",
-      "title": "雷神4：爱与雷霆",
-      "originalTitle": "Thor: Love and Thunder / 雷神4 / 雷神奇侠4：爱与雷霆(港)",
-      "year": "2022",
-      "coverPath": "covers/movie/34477861.webp",
-      "coverUrl": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2873504366.webp",
-      "detailUrl": "/movie/34477861",
-      "listSummary": "2022-07-06(中国香港) / 2022-07-08(美国) / 2022-09-08(美国网络) / 克里斯·海姆斯沃斯 / 娜塔莉·波特曼 / 克里斯蒂安·贝尔 / 泰莎·汤普森 / 塔伊加·维迪提 / 罗素·克劳 / 杰米·亚历山大 / 伊德瑞斯·艾尔巴 / 克里斯·帕拉特 / 戴夫·巴蒂斯塔 / 澳大利亚 / 美国 / 塔伊加·维迪提 / 119分钟 / 雷神4：爱与雷霆 / 喜剧 / 动作 / 爱情 / 科幻 / 奇幻 / 冒险 / 塔伊加·维迪提 Taika Waititi / 詹尼弗·凯廷·罗宾逊 Jennifer Kaytin Robinson / 斯坦·李 Stan Lee / 杰森·亚伦 / 英语",
-      "rating": 3,
-      "markedAt": "2022-09-18 00:58:40",
-      "estimatedMarkedAtRange": null,
-      "comment": "视觉真的很漂亮，imax肯定很好看吧"
     }
   ]
 }

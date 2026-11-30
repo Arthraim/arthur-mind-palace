@@ -2,6 +2,30 @@
 
 Auto-generated when exported site data changes.
 
+## 2026-11-30T17:28:41.226Z
+- Summary: +0 added, ~2 updated, -0 removed
+- Last Douban sync: 2026-11-30T16:47:47.335Z
+- movie: +0 / ~2 / -0
+- book: +0 / ~0 / -0
+- music: +0 / ~0 / -0
+- game: +0 / ~0 / -0
+- drama: +0 / ~0 / -0
+- Items:
+  - [updated] movie 两京十五日 (35235320) marked 2026-12-01 00:39:57 fields=markedAt
+  - [updated] movie 一战再战 (36176155) marked 2026-11-28 19:36:14 fields=markedAt
+
+## 2026-11-30T16:48:46.107Z
+- Summary: +2 added, ~0 updated, -0 removed
+- Last Douban sync: 2026-11-30T16:47:47.335Z
+- movie: +2 / ~0 / -0
+- book: +0 / ~0 / -0
+- music: +0 / ~0 / -0
+- game: +0 / ~0 / -0
+- drama: +0 / ~0 / -0
+- Items:
+  - [added] movie 两京十五日 (35235320) marked 2026-12-01
+  - [added] movie 一战再战 (36176155) marked 2026-11-28
+
 ## 2026-11-23T11:33:16.110Z
 - Summary: +2 added, ~2 updated, -0 removed
 - Last Douban sync: 2026-11-23T11:31:31.466Z
