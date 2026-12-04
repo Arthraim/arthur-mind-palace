@@ -1,0 +1,56 @@
+{
+  "kind": "music",
+  "sourceId": "39073262",
+  "title": "声音的隐喻",
+  "originalTitle": null,
+  "year": "2026",
+  "coverPath": "covers/music/39073262.webp",
+  "coverUrl": "https://img3.doubanio.com/view/subject/m/public/s35746019.webp",
+  "doubanUrl": "https://music.douban.com/subject/39073262/",
+  "detailUrl": "/music/39073262",
+  "listSummary": "徐佳莹,LaLa Hsu / 2026-12-04 / 专辑 / 数字(Digital) / 流行",
+  "rating": 4,
+  "markedAt": "2026-12-04 15:59:23",
+  "estimatedMarkedAtRange": null,
+  "comment": "旋律很lala，编曲很复杂，歌词有点抱歉了",
+  "metadata": [
+    {
+      "label": "Title",
+      "value": "声音的隐喻"
+    },
+    {
+      "label": "表演者",
+      "value": "徐佳莹 / LaLa Hsu"
+    },
+    {
+      "label": "流派",
+      "value": "流行"
+    },
+    {
+      "label": "专辑类型",
+      "value": "专辑"
+    },
+    {
+      "label": "介质",
+      "value": "数字(Digital)"
+    },
+    {
+      "label": "发行时间",
+      "value": "2026-12-04"
+    },
+    {
+      "label": "出版者",
+      "value": "亚神音乐"
+    },
+    {
+      "label": "唱片数",
+      "value": "1"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Douban",
+      "url": "https://music.douban.com/subject/39073262/"
+    }
+  ]
+}

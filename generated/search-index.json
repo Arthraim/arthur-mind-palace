@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:28:41.226Z",
+  "generatedAt": "2026-12-04T17:16:31.932Z",
   "entriesByKind": {
     "movie": [
       {
@@ -23685,6 +23685,21 @@
       }
     ],
     "music": [
+      {
+        "kind": "music",
+        "sourceId": "39073262",
+        "title": "声音的隐喻",
+        "originalTitle": null,
+        "year": "2026",
+        "coverPath": "covers/music/39073262.webp",
+        "coverUrl": "https://img3.doubanio.com/view/subject/m/public/s35746019.webp",
+        "detailUrl": "/music/39073262",
+        "listSummary": "徐佳莹,LaLa Hsu / 2026-12-04 / 专辑 / 数字(Digital) / 流行",
+        "rating": 4,
+        "markedAt": "2026-12-04 15:59:23",
+        "estimatedMarkedAtRange": null,
+        "comment": "旋律很lala，编曲很复杂，歌词有点抱歉了"
+      },
       {
         "kind": "music",
         "sourceId": "37812842",

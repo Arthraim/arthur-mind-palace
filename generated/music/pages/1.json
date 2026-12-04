@@ -2,9 +2,24 @@
   "kind": "music",
   "page": 1,
   "pageSize": 30,
-  "totalEntries": 55,
+  "totalEntries": 56,
   "totalPages": 2,
   "entries": [
+    {
+      "kind": "music",
+      "sourceId": "39073262",
+      "title": "声音的隐喻",
+      "originalTitle": null,
+      "year": "2026",
+      "coverPath": "covers/music/39073262.webp",
+      "coverUrl": "https://img3.doubanio.com/view/subject/m/public/s35746019.webp",
+      "detailUrl": "/music/39073262",
+      "listSummary": "徐佳莹,LaLa Hsu / 2026-12-04 / 专辑 / 数字(Digital) / 流行",
+      "rating": 4,
+      "markedAt": "2026-12-04 15:59:23",
+      "estimatedMarkedAtRange": null,
+      "comment": "旋律很lala，编曲很复杂，歌词有点抱歉了"
+    },
     {
       "kind": "music",
       "sourceId": "37812842",
@@ -439,21 +454,6 @@
       "markedAt": "2012-01-01 15:59:54",
       "estimatedMarkedAtRange": null,
       "comment": "perfect"
-    },
-    {
-      "kind": "music",
-      "sourceId": "2210561",
-      "title": "依然范特西",
-      "originalTitle": "Still Fantasy",
-      "year": "2006",
-      "coverPath": "covers/music/2210561.jpg",
-      "coverUrl": "https://img9.doubanio.com/view/subject/s/public/s1943885.jpg",
-      "detailUrl": "/music/2210561",
-      "listSummary": "周杰伦 / 2006-09-05 / 专辑 / CD / 流行",
-      "rating": 5,
-      "markedAt": "2010-10-29",
-      "estimatedMarkedAtRange": null,
-      "comment": "这张不错，可惜不够范特西。。。"
     }
   ]
 }

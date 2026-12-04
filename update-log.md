@@ -2,6 +2,17 @@
 
 Auto-generated when exported site data changes.
 
+## 2026-12-04T17:16:31.932Z
+- Summary: +1 added, ~0 updated, -0 removed
+- Last Douban sync: 2026-12-04T17:16:30.115Z
+- movie: +0 / ~0 / -0
+- book: +0 / ~0 / -0
+- music: +1 / ~0 / -0
+- game: +0 / ~0 / -0
+- drama: +0 / ~0 / -0
+- Items:
+  - [added] music 声音的隐喻 (39073262) marked 2026-12-04 15:59:23
+
 ## 2026-11-30T17:28:41.226Z
 - Summary: +0 added, ~2 updated, -0 removed
 - Last Douban sync: 2026-11-30T16:47:47.335Z
