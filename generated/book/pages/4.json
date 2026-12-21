@@ -2,9 +2,24 @@
   "kind": "book",
   "page": 4,
   "pageSize": 30,
-  "totalEntries": 167,
+  "totalEntries": 168,
   "totalPages": 6,
   "entries": [
+    {
+      "kind": "book",
+      "sourceId": "3266344",
+      "title": "盗墓笔记4 : 蛇沼鬼城",
+      "originalTitle": null,
+      "year": "2008",
+      "coverPath": "covers/book/3266344.jpg",
+      "coverUrl": "https://img2.doubanio.com/view/subject/s/public/s34564201.jpg",
+      "detailUrl": "/book/3266344",
+      "listSummary": "南派三叔 / 中国友谊出版公司 / 2008-11 / 32.80元",
+      "rating": 4,
+      "markedAt": "2015-03-17 11:51:53",
+      "estimatedMarkedAtRange": null,
+      "comment": "第一段三叔在医院拼了命填坑，后面基本就变成鬼屋、丛林探险了……"
+    },
     {
       "kind": "book",
       "sourceId": "2298149",
@@ -439,21 +454,6 @@
       "markedAt": "2013-07-16 13:03:35",
       "estimatedMarkedAtRange": null,
       "comment": null
-    },
-    {
-      "kind": "book",
-      "sourceId": "6434486",
-      "title": "上帝掷骰子吗？ : 量子物理史话",
-      "originalTitle": null,
-      "year": "2011",
-      "coverPath": "covers/book/6434486.jpg",
-      "coverUrl": "https://img1.doubanio.com/view/subject/s/public/s6475450.jpg",
-      "detailUrl": "/book/6434486",
-      "listSummary": "曹天元 / 辽宁教育出版社 / 2011-4-1 / 36.80元",
-      "rating": 5,
-      "markedAt": "2013-07-11 00:45:02",
-      "estimatedMarkedAtRange": null,
-      "comment": "太叼了！"
     }
   ]
 }

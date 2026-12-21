@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:16:31.932Z",
+  "generatedAt": "2026-12-21T21:28:03.632Z",
   "entriesByKind": {
     "movie": [
       {
@@ -21177,6 +21177,21 @@
     "book": [
       {
         "kind": "book",
+        "sourceId": "35365846",
+        "title": "假面的告白",
+        "originalTitle": "仮面の告白",
+        "year": "2021",
+        "coverPath": "covers/book/35365846.webp",
+        "coverUrl": "https://img2.doubanio.com/view/subject/l/public/s33832851.webp",
+        "detailUrl": "/book/35365846",
+        "listSummary": "[日] 三岛由纪夫 / 陈德文 / 辽宁人民出版社 / 2021-3 / 36.00元",
+        "rating": 5,
+        "markedAt": "2026-12-15 14:31:52",
+        "estimatedMarkedAtRange": null,
+        "comment": "光是读到这么细腻的描写内心的情和欲已经足够震撼了。更不要说那些性欲的阴暗面，甚至是同性的心理体验。"
+      },
+      {
+        "kind": "book",
         "sourceId": "30255008",
         "title": "潮骚",
         "originalTitle": "潮騒",
@@ -21186,7 +21201,7 @@
         "detailUrl": "/book/30255008",
         "listSummary": "[日] 三岛由纪夫 / 张舟 / 北京十月文艺出版社 / 2018-9 / 45",
         "rating": 5,
-        "markedAt": "2026-11-21",
+        "markedAt": "2026-11-21 00:20:07",
         "estimatedMarkedAtRange": null,
         "comment": "好阳光的故事，和在濑户内海的画面结合在一起，特别美好"
       },

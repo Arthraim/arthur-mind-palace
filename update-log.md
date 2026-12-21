@@ -2,6 +2,18 @@
 
 Auto-generated when exported site data changes.
 
+## 2026-12-21T21:28:03.632Z
+- Summary: +1 added, ~1 updated, -0 removed
+- Last Douban sync: 2026-12-21T21:28:02.866Z
+- movie: +0 / ~0 / -0
+- book: +1 / ~1 / -0
+- music: +0 / ~0 / -0
+- game: +0 / ~0 / -0
+- drama: +0 / ~0 / -0
+- Items:
+  - [added] book 假面的告白 (35365846) marked 2026-12-15 14:31:52
+  - [updated] book 潮骚 (30255008) marked 2026-11-21 00:20:07 fields=markedAt
+
 ## 2026-12-04T17:16:31.932Z
 - Summary: +1 added, ~0 updated, -0 removed
 - Last Douban sync: 2026-12-04T17:16:30.115Z

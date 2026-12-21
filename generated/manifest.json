@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T17:16:31.932Z",
+  "generatedAt": "2026-12-21T21:28:03.632Z",
   "pageSize": 30,
   "counts": {
     "movie": 1411,
-    "book": 167,
+    "book": 168,
     "music": 56,
     "game": 22,
     "drama": 4
@@ -15,5 +15,5 @@
     "game": 1,
     "drama": 1
   },
-  "lastDoubanSyncAt": "2026-12-04T17:16:30.115Z"
+  "lastDoubanSyncAt": "2026-12-21T21:28:02.866Z"
 }

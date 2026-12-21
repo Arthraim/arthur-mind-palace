@@ -2,9 +2,24 @@
   "kind": "book",
   "page": 2,
   "pageSize": 30,
-  "totalEntries": 167,
+  "totalEntries": 168,
   "totalPages": 6,
   "entries": [
+    {
+      "kind": "book",
+      "sourceId": "35153439",
+      "title": "助手的自我修养",
+      "originalTitle": null,
+      "year": "2020",
+      "coverPath": "covers/book/35153439.jpg",
+      "coverUrl": "https://img9.doubanio.com/view/subject/s/public/s33694214.jpg",
+      "detailUrl": "/book/35153439",
+      "listSummary": "陆烨华 / 新星出版社 / 2020-8 / 48.00",
+      "rating": 4,
+      "markedAt": "2024-04-02 19:28:54",
+      "estimatedMarkedAtRange": null,
+      "comment": "书到了一半的地方开始疯狂输出推理部分，结局有点复杂，其实最后是个简单点的小诡计就够了的感觉"
+    },
     {
       "kind": "book",
       "sourceId": "36328704",
@@ -439,21 +454,6 @@
       "markedAt": "2019-02-22 21:32:35",
       "estimatedMarkedAtRange": null,
       "comment": "目前为止最喜欢的一本鬼吹灯，层层推进，很有意思"
-    },
-    {
-      "kind": "book",
-      "sourceId": "1916726",
-      "title": "鬼吹灯之龙岭迷窟 : 龙岭迷窟",
-      "originalTitle": null,
-      "year": "2006",
-      "coverPath": "covers/book/1916726.jpg",
-      "coverUrl": "https://img9.doubanio.com/view/subject/s/public/s1890264.jpg",
-      "detailUrl": "/book/1916726",
-      "listSummary": "天下霸唱 / 安徽文艺出版社 / 2006-11-1 / 25.00元",
-      "rating": 5,
-      "markedAt": "2019-01-27 22:15:07",
-      "estimatedMarkedAtRange": null,
-      "comment": "当作两本看比较有趣"
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "kind": "book",
+  "sourceId": "35365846",
+  "title": "假面的告白",
+  "originalTitle": "仮面の告白",
+  "year": "2021",
+  "coverPath": "covers/book/35365846.webp",
+  "coverUrl": "https://img2.doubanio.com/view/subject/l/public/s33832851.webp",
+  "doubanUrl": "https://book.douban.com/subject/35365846/",
+  "detailUrl": "/book/35365846",
+  "listSummary": "[日] 三岛由纪夫 / 陈德文 / 辽宁人民出版社 / 2021-3 / 36.00元",
+  "rating": 5,
+  "markedAt": "2026-12-15 14:31:52",
+  "estimatedMarkedAtRange": null,
+  "comment": "光是读到这么细腻的描写内心的情和欲已经足够震撼了。更不要说那些性欲的阴暗面，甚至是同性的心理体验。",
+  "metadata": [
+    {
+      "label": "Original Title",
+      "value": "仮面の告白"
+    },
+    {
+      "label": "Title",
+      "value": "假面的告白"
+    },
+    {
+      "label": "作者",
+      "value": "[日] 三岛由纪夫"
+    },
+    {
+      "label": "译者",
+      "value": "陈德文"
+    },
+    {
+      "label": "出版社",
+      "value": "辽宁人民出版社"
+    },
+    {
+      "label": "出版时间",
+      "value": "2021-3"
+    },
+    {
+      "label": "ISBN",
+      "value": "9787205100667"
+    },
+    {
+      "label": "页数",
+      "value": "264"
+    },
+    {
+      "label": "装帧",
+      "value": "平装"
+    },
+    {
+      "label": "定价",
+      "value": "36.00元"
+    },
+    {
+      "label": "原作名",
+      "value": "仮面の告白"
+    },
+    {
+      "label": "丛书",
+      "value": "一頁文库·三岛由纪夫作品"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Douban",
+      "url": "https://book.douban.com/subject/35365846/"
+    }
+  ]
+}
